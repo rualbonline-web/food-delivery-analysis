@@ -63,7 +63,7 @@
 
 ## Посилання
 
-- Дашборд: Tableau Public URL
+- Дашборд: [Tableau Public URL](https://public.tableau.com/app/profile/rut.albrekht/vizzes)
 - Презентація: [presentation/](presentation/)
 
 ## Структура репозиторію
