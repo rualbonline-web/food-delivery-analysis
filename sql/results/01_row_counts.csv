@@ -1,0 +1,10 @@
+table_name,rows_loaded,rows_expected
+orders,55078,55078
+customers,7025,7025
+restaurants,186,186
+couriers,375,375
+cities,5,5
+weather_daily,3798,3798
+marketing_spend,480,480
+ab_test_sessions,32000,32000
+new_orders,300,300

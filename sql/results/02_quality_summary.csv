@@ -1,0 +1,13 @@
+problem,rows_cnt,decision
+orders: повні дублікати,140,"видалено (ROW_NUMBER, rn = 1)"
+orders: payment_method у різному регістрі/з пробілами,600,LOWER(TRIM()) → 4 значення
+orders: від'ємна знижка (і через неї total не сходиться),6,ABS(discount_uah)
+orders: distance_km = 0 або > 50,20,видалено
+orders: delivery_time_min < 0 або > 300,19,видалено
+"orders: немає погоди за (місто, дата)",163,"LEFT JOIN, condition = unknown"
+customers: повні дублікати,25,"видалено (ROW_NUMBER, rn = 1)"
+"customers: місто написане інакше, ніж у cities",212,CASE → 5 міст
+customers: age NULL,382,залишено NULL
+customers: age < 16 або > 90,6,→ NULL
+customers: gender NULL,563,→ unknown
+couriers: vehicle_type NULL,4,→ unknown

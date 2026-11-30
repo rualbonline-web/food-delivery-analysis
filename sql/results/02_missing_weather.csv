@@ -1,0 +1,13 @@
+city,order_date,orders_without_weather
+Dnipro,2025-01-06,7
+Kharkiv,2025-01-09,9
+Kharkiv,2025-01-30,10
+Lviv,2025-03-21,21
+Lviv,2025-03-23,17
+Dnipro,2025-05-31,10
+Lviv,2025-06-25,13
+Lviv,2025-07-04,13
+Kharkiv,2025-08-05,11
+Dnipro,2025-09-14,15
+Odesa,2025-11-30,23
+Kharkiv,2025-12-18,14

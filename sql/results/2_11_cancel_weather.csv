@@ -1,0 +1,6 @@
+condition,orders_all,cancelled,cancel_pct,long_wait_share_pct,courier_not_found_share_pct
+snow,4754,309,6.5,24.9,20.1
+unknown,163,7,4.29,57.1,0.0
+rain,9379,379,4.04,27.7,14.0
+clear,26140,1036,3.96,31.0,15.1
+cloudy,14463,513,3.55,28.5,14.2

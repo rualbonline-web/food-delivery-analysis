@@ -1,0 +1,4 @@
+order_datetime,subtotal_uah,total_uah,distance_km,items_count,courier_id,customer_rating,rows_cnt
+text,real,real,real,integer,text,null,31103
+text,real,real,real,integer,text,real,23631
+text,real,real,real,integer,null,null,344

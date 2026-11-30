@@ -1,0 +1,7 @@
+relation,orphan_rows
+orders → customers,0
+orders → restaurants,0
+orders → couriers (courier_id не NULL),0
+ab_test_sessions → customers,0
+new_orders → restaurants,0
+couriers: vehicle_type IS NULL,4

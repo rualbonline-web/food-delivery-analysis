@@ -1,0 +1,7 @@
+rule_name,rows_cnt
+distance_km = 0,12
+distance_km > 50,8
+delivery_time_min < 0,4
+delivery_time_min > 300,15
+discount_uah < 0,6
+age < 16 або > 90,6

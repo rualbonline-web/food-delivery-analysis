@@ -1,0 +1,2 @@
+sessions_treatment,sessions_control,conv_control_pct,conv_treatment_pct,uplift_pp,uplift_rel_pct,aov_control,aov_treatment,extra_orders_per_test_period
+16198,15802,11.2,12.42,1.22,10.9,577.0,569.0,390.0

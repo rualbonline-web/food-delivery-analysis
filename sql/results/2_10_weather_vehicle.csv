@@ -1,0 +1,5 @@
+condition,delivered,time_bike,time_scooter,time_car,late_pct_bike,late_pct_scooter,late_pct_car
+clear,24844,39.3,34.1,35.6,34.9,16.3,21.2
+cloudy,13819,39.2,34.2,35.4,34.1,17.1,21.5
+rain,8902,44.1,35.8,36.5,56.0,22.1,24.7
+snow,4386,48.7,38.3,38.8,71.8,30.5,35.0

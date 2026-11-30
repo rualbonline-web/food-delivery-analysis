@@ -1,0 +1,4 @@
+device_os,sessions_control,sessions_treatment,conv_control_pct,conv_treatment_pct,uplift_pp
+iOS,6622,6736,11.45,13.46,2.02
+Web,2138,2195,9.12,10.39,1.27
+Android,7042,7267,11.6,12.07,0.47

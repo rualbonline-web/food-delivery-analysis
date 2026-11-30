@@ -1,0 +1,16 @@
+city,rnk,restaurant_name,cuisine,gmv,delivered,city_gmv_share_pct
+Dnipro,1,Little Maki,Sushi,426252.0,420,17.2
+Dnipro,2,Lucky Salad,Healthy,322855.0,373,13.1
+Dnipro,3,Little Roll,Sushi,214584.0,203,8.7
+Kharkiv,1,Happy Maki,Sushi,256482.0,329,9.3
+Kharkiv,2,Golden Pizza,Pizza,241396.0,474,8.8
+Kharkiv,3,Royal Sushi,Sushi,193475.0,182,7.0
+Kyiv,1,Big Patty,Burgers,424583.0,747,5.3
+Kyiv,2,Green Noodle,Asian,359852.0,501,4.5
+Kyiv,3,Royal Roll,Sushi,349580.0,335,4.4
+Lviv,1,Fresh Patty,Burgers,277945.0,496,8.3
+Lviv,2,Golden Khata,Ukrainian,236620.0,484,7.1
+Lviv,3,Golden Pizzeria,Pizza,184495.0,367,5.5
+Odesa,1,Lucky Pizzeria,Pizza,262171.0,334,8.9
+Odesa,2,Urban Slice,Pizza,198345.0,323,6.7
+Odesa,3,Sunny Donut,Desserts,183643.0,325,6.2

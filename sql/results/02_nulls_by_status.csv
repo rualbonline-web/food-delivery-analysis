@@ -1,0 +1,3 @@
+status,orders_cnt,courier_id_nulls,delivery_time_nulls,cancel_reason_nulls,rating_nulls
+cancelled,2249,344,2249,0,2249
+delivered,52829,0,0,52829,29198

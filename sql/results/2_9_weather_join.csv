@@ -1,0 +1,3 @@
+join_type,orders_cnt,gmv
+INNER JOIN,54736,31502141.0
+LEFT JOIN,54899,31593547.0

@@ -1,0 +1,6 @@
+city,delivered,gmv,aov,platform_revenue,revenue_share_pct,take_rate_pct,restaurants,restaurants_share_pct,population_k,orders_per_1000_residents
+Kyiv,21655,12742138.0,588.4,2734541.0,40.9,21.5,70,37.6,2950,7.34
+Lviv,9725,5463625.0,561.8,1165077.0,17.4,21.3,34,18.3,720,13.51
+Odesa,7947,4861244.0,611.7,1046849.0,15.7,21.5,30,16.1,1010,7.87
+Kharkiv,7100,4440117.0,625.4,892263.0,13.3,20.1,26,14.0,1400,5.07
+Dnipro,6228,4086423.0,656.1,848935.0,12.7,20.8,26,14.0,960,6.49

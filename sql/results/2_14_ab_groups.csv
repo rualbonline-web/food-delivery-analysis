@@ -1,0 +1,3 @@
+test_group,sessions,sessions_share_pct,conversions,conversion_pct,avg_order_value,avg_checkout_sec,median_checkout_sec
+control,15802,49.4,1770,11.2,576.8,96.3,83.0
+treatment,16198,50.6,2012,12.42,569.3,80.9,70.0

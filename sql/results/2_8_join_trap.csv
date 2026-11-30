@@ -1,0 +1,4 @@
+step,rows_cnt
+1. orders_clean,54899
+2. orders_clean JOIN customers (сира),55094
+3. orders_clean JOIN customers_clean,54899

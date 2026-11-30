@@ -1,0 +1,129 @@
+// «ЇжаПоруч» — схема для https://dbdiagram.io (вставити цей код у редактор)
+
+Table orders {
+  order_id text [pk]
+  customer_id text
+  restaurant_id text
+  courier_id text
+  order_datetime timestamp
+  platform text
+  payment_method text
+  items_count integer
+  subtotal_uah real
+  discount_uah real
+  delivery_fee_uah real
+  total_uah real
+  tip_uah integer
+  promo_code text
+  distance_km real
+  status text
+  cancel_reason text
+  prep_time_min real
+  promised_time_min real
+  delivery_time_min real
+  customer_rating real
+}
+
+Table customers {
+  customer_id text [pk]
+  signup_date date
+  city text
+  age integer
+  gender text
+  acquisition_channel text
+  device_os text
+  loyalty_member integer
+}
+
+Table restaurants {
+  restaurant_id text [pk]
+  restaurant_name text
+  city text
+  cuisine text
+  price_level integer
+  avg_prep_time_min real
+  commission_rate real
+  partner_since date
+}
+
+Table couriers {
+  courier_id text [pk]
+  city text
+  vehicle_type text
+  employment_type text
+  hire_date date
+  courier_age integer
+}
+
+Table cities {
+  city text [pk]
+  region text
+  latitude real
+  longitude real
+  population_k integer
+  launch_date date
+}
+
+Table weather_daily {
+  city text
+  date date
+  condition text
+  temp_c real
+  precipitation_mm real
+
+  indexes {
+    (city, date) [pk]
+  }
+}
+
+Table marketing_spend {
+  month date
+  city text
+  channel text
+  spend_uah real
+
+  indexes {
+    (month, city, channel) [pk]
+  }
+}
+
+Table ab_test_sessions {
+  session_id text [pk]
+  customer_id text
+  session_datetime timestamp
+  test_group text
+  device_os text
+  city text
+  checkout_time_sec real
+  converted integer
+  order_value_uah real
+}
+
+Table new_orders {
+  order_id text [pk]
+  customer_id text
+  restaurant_id text
+  courier_id text
+  order_datetime timestamp
+  platform text
+  items_count integer
+  distance_km real
+  promised_time_min real
+}
+
+Ref: orders.customer_id > customers.customer_id
+Ref: orders.restaurant_id > restaurants.restaurant_id
+Ref: orders.courier_id > couriers.courier_id
+Ref: restaurants.city > cities.city
+Ref: couriers.city > cities.city
+Ref: customers.city > cities.city // після виправлення назв (customers_clean)
+Ref: weather_daily.city > cities.city
+Ref: marketing_spend.city > cities.city
+Ref: ab_test_sessions.customer_id > customers.customer_id
+Ref: new_orders.customer_id > customers.customer_id
+Ref: new_orders.restaurant_id > restaurants.restaurant_id
+Ref: new_orders.courier_id > couriers.courier_id
+
+// orders ↔ weather_daily: зв'язок за двома полями — (restaurants.city, DATE(orders.order_datetime)) = (weather_daily.city, weather_daily.date).
+// Колонки city в orders немає, тому в DBML цей зв'язок не оголошено: місто береться через restaurants.
+// marketing_spend ↔ customers: агрегатний зв'язок за channel = acquisition_channel (для CAC), не за ключем рядка.

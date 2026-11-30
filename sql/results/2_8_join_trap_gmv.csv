@@ -1,0 +1,3 @@
+variant,gmv
+JOIN customers (сира),31708005.0
+JOIN customers_clean,31593547.0

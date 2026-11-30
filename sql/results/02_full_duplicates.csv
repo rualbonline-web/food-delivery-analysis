@@ -1,0 +1,3 @@
+table_name,all_rows,distinct_rows,distinct_keys
+orders,55078,54938,54938
+customers,7025,7000,7000

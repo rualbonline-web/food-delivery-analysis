@@ -1,0 +1,15 @@
+column_name,min_value,max_value
+order_datetime,2024-01-01 00:59:40,2025-12-31 23:59:41
+subtotal_uah,61.0,4261.0
+discount_uah,-150.0,381.0
+delivery_fee_uah,0.0,100.0
+total_uah,71.0,4261.0
+tip_uah,0,100
+items_count,1,9
+distance_km,0.0,392.24
+prep_time_min,3.0,65.8
+promised_time_min,30.0,80.0
+delivery_time_min,-30.0,890.0
+customer_rating,1.0,5.0
+customers.age,0,150
+customers.signup_date,2023-06-02,2025-12-19
